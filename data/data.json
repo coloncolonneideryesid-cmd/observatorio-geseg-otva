@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "events": [
   {
    "id": "CO-2026-001",
@@ -2299,20 +2299,20 @@
    "m_civ": 0,
    "m_fp": 0,
    "h_civ": 0,
-   "h_fp": 0,
-   "h_nota": "Sin lesionados en los reportes iniciales; no hay balance oficial definitivo.",
-   "danos": "No precisados en los reportes iniciales.",
+   "h_fp": 1,
+   "h_nota": "Una patrullera herida de forma leve en un brazo; sin fallecidos.",
+   "danos": "Daños materiales en las instalaciones de la estación.",
    "eco": "No cuantificado",
    "desplaz": "Algunos habitantes abandonaron la zona durante el ataque, sin cifra",
    "servicios": "No documentado",
    "estado": "Preliminar",
    "discrepancia": "",
    "fuentes": [
-    "https://www.eltiempo.com/colombia/otras-ciudades/reportan-nuevo-ataque-con-drones-contra-estacion-de-policia-en-curumani-en-el-cesar-explosivos-quedaron-grabados-por-la-comunidad-esto-se-sabe-3603303",
-    "https://www.infobae.com/colombia/2026/11/23/nuevo-ataque-con-drones-explosivos-en-el-cesar-bombardearon-la-estacion-de-policia-de-curumani/",
-    "https://larazon.co/curumani-suma-tres-ataques-en-noviembre-drones-lanzan-explosivos-contra-la-estacion-de-policia/"
+    "https://www.vanguardia.com/colombia/2026/11/23/reportan-explosiones-durante-ataque-con-drones-a-estacion-de-policia-en-curumani-cesar/",
+    "https://www.aldia.co/que-pasa/ataque-con-drones-contra-estacion-de-policia-deja-una-patrullera-herida-en-curumani-129271",
+    "https://www.infobae.com/colombia/2026/11/23/nuevo-ataque-con-drones-explosivos-en-el-cesar-bombardearon-la-estacion-de-policia-de-curumani/"
    ],
-   "actualizacion": "2026-11-23",
+   "actualizacion": "2026-11-29",
    "id": "CO-2026-066"
   },
   {
@@ -2710,7 +2710,7 @@
    "m_civ": 0,
    "m_fp": 0,
    "h_civ": 0,
-   "h_fp": 2,
+   "h_fp": 4,
    "desplaz": "No documentado",
    "servicios": "No documentado",
    "estado": "Preliminar",
@@ -2729,17 +2729,124 @@
    "grupo": "No determinado",
    "atrib": "E",
    "evidencia": "Semana y Vanguardia señalan que ninguna autoridad ha atribuido el hecho a una organización armada.",
-   "h_nota": "Dos policías heridos; sin parte médico detallado.",
+   "h_nota": "Cuatro uniformados heridos, según el balance publicado el 29-nov por La Opinión; sin parte médico detallado.",
    "danos": "No descritos.",
    "fuentes": [
     "https://www.semana.com/nacion/cucuta/articulo/tension-en-norte-de-santander-explosion-contra-la-policia-deja-dos-uniformados-heridos-en-los-patios/202622/",
     "https://www.vanguardia.com/colombia/2026/11/27/dos-policias-heridos-por-explosion-de-cuerpo-bomba-en-los-patios/",
-    "https://www.elheraldo.co/colombia/2026/11/27/dos-policias-resultaron-heridos-tras-explosion-de-artefacto-en-los-patios-norte-de-santander/"
+    "https://laopinion.co/judicial/cuatro-atentados-en-cinco-dias-explosiva-semana-para-la-fuerza-publica-en-norte-de"
    ],
    "id": "CO-2026-078",
    "discrepancia": "",
    "eco": "No cuantificado",
-   "actualizacion": "2026-11-27"
+   "actualizacion": "2026-11-29"
+  },
+  {
+   "prec_coord": "Municipal aproximada",
+   "m_civ": 0,
+   "m_fp": 1,
+   "h_civ": 0,
+   "h_fp": 0,
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-11-29",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "fecha": "2026-11-27",
+   "hora": "12:15",
+   "depto": "Bolívar",
+   "mpio": "Arenal",
+   "lat": 8.46,
+   "lon": -73.94,
+   "lugar": "Estación de Policía de Arenal",
+   "tipo": "Ataque con explosivos lanzados desde drones contra la estación de Policía, acompañado de disparos",
+   "mod": "Dron con explosivos",
+   "autor": "ELN (hipótesis preliminar; sin confirmación oficial)",
+   "grupo": "ELN",
+   "atrib": "D",
+   "evidencia": "Infobae recoge una hipótesis preliminar que apunta a frentes del ELN, según reportes de las autoridades; El Norte señala que no se ha establecido oficialmente la estructura responsable.",
+   "h_nota": "Un subintendente de la Policía muerto; no se reportan heridos.",
+   "danos": "No descritos.",
+   "fuentes": [
+    "https://www.infobae.com/colombia/2026/11/27/ataque-con-drones-contra-estacion-de-policia-en-arenal-bolivar-dejo-a-un-subintendente-asesinado-de-la-espriella-dijo-que-no-quedara-en-la-impunidad/",
+    "https://www.vanguardia.com/judicial/2026/11/27/eln-habria-atacado-nuevamente-con-drones-explosivos-a-la-policia-en-el-sur-de-bolivar/",
+    "https://elnorte.com.co/ataque-con-drones-explosivos-en-bolivar-asesinan-a-subintendente-de-la-policia-en-arenal/"
+   ],
+   "id": "CO-2026-079"
+  },
+  {
+   "prec_coord": "Municipal aproximada",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 0,
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-11-29",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "fecha": "2026-11-27",
+   "hora": "19:50",
+   "depto": "Norte de Santander",
+   "mpio": "Ocaña",
+   "lat": 8.24,
+   "lon": -73.35,
+   "lugar": "Subestación de Policía del corregimiento de Otaré",
+   "tipo": "Artefacto explosivo lanzado desde un dron contra la subestación de Policía; cayó en la parte posterior",
+   "mod": "Dron con explosivos",
+   "autor": "No atribuido: las autoridades no han señalado responsables",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "La Opinión e Infobae no registran atribución oficial del hecho.",
+   "h_nota": "Sin personas heridas según el reporte preliminar.",
+   "danos": "Solo daños materiales, sin detalle.",
+   "fuentes": [
+    "https://laopinion.co/judicial/cuatro-atentados-en-cinco-dias-explosiva-semana-para-la-fuerza-publica-en-norte-de",
+    "https://www.infobae.com/colombia/2026/11/28/reportaron-ataque-con-explosivos-contra-las-subestaciones-de-policia-en-cucuta-y-ocana-abelardo-de-la-espriella-se-pronuncio/"
+   ],
+   "id": "CO-2026-080"
+  },
+  {
+   "prec_coord": "Municipal aproximada",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 0,
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-11-29",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "fecha": "2026-11-27",
+   "hora": "22:35",
+   "depto": "Norte de Santander",
+   "mpio": "Cúcuta",
+   "lat": 7.89,
+   "lon": -72.5,
+   "lugar": "Subestación de Policía del corregimiento de Agua Clara",
+   "tipo": "Artefacto explosivo lanzado desde motocicletas contra la fachada de la subestación de Policía",
+   "mod": "Granada / artefacto lanzado",
+   "autor": "No atribuido: las autoridades investigan",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "El Presidente y el Ministro de Defensa condenaron el hecho sin nombrar una organización, según los medios consultados.",
+   "h_nota": "Sin personas heridas, según la Policía.",
+   "danos": "Daños materiales en la fachada de la subestación.",
+   "fuentes": [
+    "https://www.vanguardia.com/colombia/2026/11/28/lanzaron-artefacto-explosivo-contra-subestacion-de-policia-en-cucuta/",
+    "https://www.eltiempo.com/amp/colombia/nuevo-atentado-contra-la-policia-en-cucuta-lanzaron-explosivo-contra-subestacion-en-zona-rural-3605127",
+    "https://laopinion.co/judicial/cuatro-atentados-en-cinco-dias-explosiva-semana-para-la-fuerza-publica-en-norte-de"
+   ],
+   "id": "CO-2026-081"
   }
  ],
  "excluded": [
@@ -2973,6 +3080,20 @@
    "Vía a Puerto Gaitán (km 16)",
    "Vehículo con cilindros explosivos en rampas de lanzamiento interceptado por el Ejército; dos capturados",
    "Atentado frustrado sin detonación (la nota es del 27-nov y no precisa la fecha de la interceptación)."
+  ],
+  [
+   "2026-11-28",
+   "Atlántico",
+   "Barranquilla",
+   "Dragoneante del Inpec herido a disparos desde una motocicleta cerca de la cárcel El Bosque",
+   "Sin responsables, móvil ni vínculo con una organización armada establecidos."
+  ],
+  [
+   "2026-11-27",
+   "Huila",
+   "Suaza",
+   "Una mujer fue asesinada a disparos en un establecimiento del centro poblado de Guayabal; se dejó un panfleto",
+   "Vínculo no documentado: la autenticidad del panfleto estaba en verificación."
   ]
  ],
  "context": [
