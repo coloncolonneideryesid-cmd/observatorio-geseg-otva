@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3097,6 +3097,42 @@
    ],
    "actualizacion": "2026-12-03",
    "id": "CO-2026-088"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:20",
+   "depto": "Caquetá",
+   "mpio": "San Vicente del Caguán",
+   "lat": 2.12,
+   "lon": -74.77,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Casco urbano, barrio El Laguito, sobre una vía principal",
+   "tipo": "Motocicleta cargada con explosivos detonada al paso de patrullas de la Policía",
+   "mod": "Vehículo con explosivos",
+   "objetivo": "Fuerza Pública",
+   "clase": "Presunto acto terrorista (clasificación analítica provisional)",
+   "autor": "Disidencias de las FARC bajo el mando de alias Calarcá (hipótesis principal del Gobernador del Caquetá; sin confirmación oficial)",
+   "grupo": "Disidencias FARC",
+   "atrib": "D",
+   "evidencia": "Hipótesis expresada por el Gobernador del Caquetá; la Policía Nacional trabaja para establecer la autoría y las autoridades no han atribuido oficialmente el hecho, según los medios consultados. No es un hecho judicialmente probado.",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 3,
+   "h_fp": 3,
+   "h_nota": "Seis heridos según la Policía Nacional y el Gobernador: tres uniformados y tres civiles; un policía con quemaduras y esquirlas y un civil en cuidados intensivos, según reportes médicos citados por medios.",
+   "danos": "Afectaciones en establecimientos comerciales del sector.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "eco": "No cuantificado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "fuentes": [
+    "https://www.infobae.com/colombia/2026/12/03/ejercito-y-gobernacion-del-caqueta-instalaron-un-consejo-de-seguridad-tras-el-atentado-en-san-vicente-del-caguan-esto-de-sabe-de-los-heridos/",
+    "https://diariodelhuila.com/motobomba-en-san-vicente-del-caguan-deja-policias-y-civiles-heridos/",
+    "https://opanoticias.com/public/atentado-en-caqueta-deja-seis-personas-heridas/457098"
+   ],
+   "actualizacion": "2026-12-04",
+   "id": "CO-2026-089"
   }
  ],
  "excluded": [
@@ -3372,6 +3408,13 @@
    "Vía Monterrey–Tauramena",
    "Vehículo con unos 150 kg de ANFO abandonado en el peaje Tacuya; detonó un cordón, la carga principal no se activó y fue desactivada por la Policía y el Ejército",
    "Atentado frustrado: la carga principal no detonó; los medios difieren sobre daños en la infraestructura y no hay víctimas."
+  ],
+  [
+   "2026-12-04",
+   "Huila",
+   "Campoalegre",
+   "Cilindro con unos 30 kg de explosivos transportado en una motocicleta en la variante Campoalegre–Hobo; dos capturados y destrucción controlada",
+   "Atentado frustrado sin detonación; la fecha del procedimiento no se precisa (se usa la de publicación) y las fuentes difieren sobre la pertenencia de los capturados a una estructura armada."
   ]
  ],
  "context": [
