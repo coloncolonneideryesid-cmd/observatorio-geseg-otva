@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3133,6 +3133,42 @@
    ],
    "actualizacion": "2026-12-04",
    "id": "CO-2026-089"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "17:45",
+   "depto": "Risaralda",
+   "mpio": "Pueblo Rico",
+   "lat": 5.22,
+   "lon": -76.03,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Subestación de Policía del corregimiento de Santa Cecilia, límite con Chocó",
+   "tipo": "Artefactos explosivos lanzados desde drones contra la subestación de Policía",
+   "mod": "Dron con explosivos",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "autor": "ELN (atribución del Ministerio de Defensa; la Policía señala la injerencia del frente Manuel Hernández «El Boche» en la zona y verifica responsables)",
+   "grupo": "ELN",
+   "atrib": "B",
+   "evidencia": "El Ministerio de Defensa atribuyó el ataque al ELN; la Policía Nacional indicó que en la zona tiene injerencia el frente Manuel Hernández «El Boche» y que adelanta verificaciones para individualizar a los responsables. No es un hecho judicialmente probado.",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 5,
+   "h_nota": "Cinco policías lesionados según el comunicado del Departamento de Policía Risaralda; dos trasladados a Pereira, según un medio.",
+   "danos": "Afectaciones en algunas viviendas del sector, según reportes citados por un medio; sin detalle oficial.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "eco": "No cuantificado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "fuentes": [
+    "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-dron-contra-subestacion-de-policia-en-pueblo-rico-risaralda-deja-cinco-uniformados-heridos-3607268",
+    "https://www.infobae.com/colombia/2026/12/05/ataque-con-drones-contra-subestacion-de-policia-en-risaralda-dejo-cinco-uniformados-heridos/",
+    "https://www.elnuevodia.com.co/colombia/ataque-con-drones-y-explosivos-dejo-cinco-policias-heridos-en-risaralda-541950"
+   ],
+   "actualizacion": "2026-12-05",
+   "id": "CO-2026-090"
   }
  ],
  "excluded": [
