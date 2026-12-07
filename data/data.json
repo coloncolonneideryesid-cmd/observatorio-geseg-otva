@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3169,6 +3169,42 @@
    ],
    "actualizacion": "2026-12-05",
    "id": "CO-2026-090"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "Noche",
+   "depto": "Casanare",
+   "mpio": "Hato Corozal",
+   "lat": 6.15,
+   "lon": -71.76,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Zona rural de Hato Corozal",
+   "tipo": "Emboscada con explosivos activados al paso de tropas que adelantaban operaciones militares",
+   "mod": "Explosivo / IED",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "autor": "ELN, Frente de Guerra Oriental (atribución del Ejército; presunta)",
+   "grupo": "ELN",
+   "atrib": "B",
+   "evidencia": "El Ejército, mediante comunicado de la Décima Sexta Brigada citado por los medios, atribuyó presuntamente el hecho al Frente de Guerra Oriental del ELN. No es un hecho judicialmente probado.",
+   "m_civ": 0,
+   "m_fp": 2,
+   "h_civ": 0,
+   "h_fp": 0,
+   "h_nota": "No se reportan heridos.",
+   "danos": "No se reportan daños materiales.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "eco": "No cuantificado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "fuentes": [
+    "https://larazon.co/emboscada-con-explosivos-en-hato-corozal-deja-dos-soldados-muertos-ejercito-culpa-al-eln/",
+    "https://www.infobae.com/colombia/2026/12/06/el-representante-diego-garcia-hizo-un-llamado-tras-presunto-ataque-del-eln-que-habria-dejado-dos-soldados-muertos-en-casanare/",
+    "https://diariodelnorte.net/nacion/dos-soldados-del-ejercito-murieron-en-atentado-con-explosivos-atribuido-al-eln-en-casanare/"
+   ],
+   "actualizacion": "2026-12-06",
+   "id": "CO-2026-091"
   }
  ],
  "excluded": [
@@ -3451,6 +3487,20 @@
    "Campoalegre",
    "Cilindro con unos 30 kg de explosivos transportado en una motocicleta en la variante Campoalegre–Hobo; dos capturados y destrucción controlada",
    "Atentado frustrado sin detonación; la fecha del procedimiento no se precisa (se usa la de publicación) y las fuentes difieren sobre la pertenencia de los capturados a una estructura armada."
+  ],
+  [
+   "2026-12-05",
+   "Magdalena",
+   "Santa Marta",
+   "Ataque con arma de fuego en el Mercado Público contra un subintendente de la Policía que estaba de vacaciones; dos heridos",
+   "Sin atribución ni vínculo documentado con violencia armada organizada; la Policía examina hipótesis de hurto o agresión dirigida."
+  ],
+  [
+   "2026-12-06",
+   "Atlántico",
+   "Barranquilla",
+   "Ataque armado contra un dragoneante del INPEC, herido leve por esquirlas",
+   "Fecha del hecho no verificable en la fuente leída y sin autoría atribuida; no se registra hasta contar con fecha y segunda fuente."
   ]
  ],
  "context": [
