@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3349,6 +3349,41 @@
    ],
    "id": "CO-2026-095",
    "actualizacion": "2026-12-07"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "Sin dato",
+   "depto": "Norte de Santander",
+   "mpio": "Sardinata",
+   "lat": 8.08,
+   "lon": -72.8,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Corregimiento de Luis Vero, centro poblado",
+   "tipo": "Explosivo lanzado desde un dron que impactó una vivienda e hirió a una adulta mayor, quien murió al día siguiente",
+   "mod": "Dron con explosivos",
+   "objetivo": "Población civil",
+   "clase": "Incierto – autoría y finalidad no establecidas",
+   "autor": "No atribuido: no hay confirmación oficial sobre el responsable",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "Las notas consultadas no informan que alguna autoridad haya nombrado al responsable; el medio sitúa el hecho en el marco de enfrentamientos entre grupos armados ilegales en la zona.",
+   "m_civ": 1,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 0,
+   "h_nota": "Una civil, adulta mayor, herida el 5-dic; murió el 6-dic en un centro asistencial de Cúcuta.",
+   "danos": "Tres viviendas con daños materiales, según la Alcaldía y la Personería de Sardinata citadas por la prensa.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "fuentes": [
+    "https://vanguardia.com/judicial/2026/12/06/murio-adulta-mayor-herida-en-ataque-con-dron-en-sardinata-catatumbo",
+    "https://www.semana.com/nacion/cucuta/articulo/nuevo-ataque-con-drones-en-el-catatumbo-deja-a-una-adulta-mayor-gravemente-herida/202603/"
+   ],
+   "id": "CO-2026-096",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-08"
   }
  ],
  "excluded": [
@@ -3652,6 +3687,20 @@
    "Algeciras",
    "Artefacto explosivo contra una agencia de mensajería, con daños en el inmueble y sin heridos confirmados",
    "Sin responsables, móvil ni vínculo con una organización armada establecidos. Se revisará si las autoridades lo establecen."
+  ],
+  [
+   "2026-12-08",
+   "Valle del Cauca",
+   "Jamundí",
+   "Camioneta con cilindros bomba (unos 420 kg de explosivos) interceptada en el sector Paso de la Bolsa antes de llegar a la estación de Policía; dos presuntos disidentes muertos en el operativo y destrucción controlada de la carga",
+   "Atentado frustrado sin detonación contra el objetivo y muertes en un operativo de la Fuerza Pública."
+  ],
+  [
+   "2026-12-07",
+   "Córdoba",
+   "Vía Tierralta–Montería",
+   "Disparos contra el vehículo blindado de protección en el que viajaba un periodista, sin heridos",
+   "Sin atribución, móvil ni vínculo con una organización armada establecidos. Se revisará si las autoridades lo establecen."
   ]
  ],
  "context": [
