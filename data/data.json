@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3384,6 +3384,112 @@
    "discrepancia": "",
    "eco": "No cuantificado",
    "actualizacion": "2026-12-08"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "Sin dato",
+   "depto": "Nariño",
+   "mpio": "Pasto",
+   "lat": 1.21,
+   "lon": -77.28,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Barrio El Bosque, cerca del helipuerto dispuesto para la llegada del Presidente",
+   "tipo": "Dron con artefacto explosivo dirigido, según el Gobierno, contra el dispositivo de llegada del Presidente; no alcanzó el helicóptero y cayó sobre una vivienda-taller de costura, con dos civiles muertos",
+   "mod": "Dron con explosivos",
+   "objetivo": "Fuerza Pública y población civil",
+   "clase": "Presunto acto terrorista (clasificación analítica provisional)",
+   "autor": "Frente Franco Benavides del Estado Mayor Central (hipótesis de trabajo del Ministerio de Defensa; sin confirmación oficial definitiva)",
+   "grupo": "Disidencias FARC",
+   "atrib": "D",
+   "evidencia": "El Ministro de Defensa señaló que la acción habría sido perpetrada por esa estructura y se investiga la posible participación de un cabecilla; el Ministerio indica que no existe confirmación oficial que lo atribuya directamente.",
+   "m_civ": 2,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 0,
+   "h_nota": "Dos civiles muertos (una mujer en el lugar y un adulto mayor horas después); no se reportan uniformados heridos.",
+   "danos": "Vivienda y taller de costura destruidos, según un familiar de las víctimas citado por la prensa.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-10",
+   "fuentes": [
+    "https://www.infobae.com/colombia/2026/12/10/murio-la-segunda-victima-del-atentado-contra-abelardo-de-la-espriella-en-pasto-era-un-adulto-mayor-y-familiar-de-un-funcionario-del-ideam/",
+    "https://diariodelnorte.net/nacion/investigan-a-caregato-por-presunta-participacion-en-ataque-con-dron-durante-llegada-de-de-la-espriella-a-pasto/",
+    "https://www.infobae.com/colombia/2026/12/10/el-es-alias-caregato-seria-el-responsable-del-atentado-contra-helicoptero-de-abelardo-de-la-espriella-en-narino-es-cabecilla-de-las-disidencias-de-ivan-mordisco/"
+   ],
+   "id": "CO-2026-097"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "Sin dato",
+   "depto": "Norte de Santander",
+   "mpio": "El Tarra",
+   "lat": 8.58,
+   "lon": -73.1,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Casco urbano, barrios Primero de Enero y Puente Rojo",
+   "tipo": "Ataque con drones cargados de explosivos contra el casco urbano, con varias explosiones; tres muertos (uno menor de edad) y heridos",
+   "mod": "Dron con explosivos",
+   "objetivo": "Población civil",
+   "clase": "Incierto – autoría y finalidad no establecidas",
+   "autor": "No atribuido: las autoridades locales no han nombrado públicamente al responsable",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "Las notas leídas indican que las autoridades no atribuyeron públicamente el ataque a un grupo específico; se menciona como contexto la disputa armada en el Catatumbo.",
+   "m_civ": 3,
+   "m_fp": 0,
+   "h_civ": 12,
+   "h_fp": 0,
+   "h_nota": "Tres civiles muertos, uno menor de edad, y 12 heridos, según el alcalde; otros reportes preliminares difieren.",
+   "danos": "Una vivienda con incendio y establecimientos comerciales afectados, según la prensa; la Alcaldía decretó toque de queda hasta el 24-dic.",
+   "desplaz": "Familias campesinas reubicadas en albergues temporales, según la prensa",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-10",
+   "fuentes": [
+    "https://telemedellin.tv/ataque-drones-en-el-tarra-tres-muertos-12-heridos/",
+    "https://www.infobae.com/colombia/2026/12/10/nuevo-ataque-con-drones-cargados-de-explosivos-en-el-casco-urbano-de-el-tarra-norte-de-santander-dejo-varios-heridos/",
+    "https://www.infobae.com/colombia/2026/12/10/el-tarra-norte-de-santander-decreto-toque-de-queda-hasta-el-24-de-diciembre-tras-ataque-con-drones-que-dejo-dos-muertos/"
+   ],
+   "id": "CO-2026-098"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "Sin dato",
+   "depto": "Cesar",
+   "mpio": "Pelaya",
+   "lat": 8.69,
+   "lon": -73.67,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Área urbana o cercana donde se encontraban tropas del Ejército",
+   "tipo": "Ataques con drones contra tropas del Ejército, con cuatro militares gravemente heridos trasladados a Aguachica",
+   "mod": "Dron con explosivos",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "autor": "No atribuido: la nota consultada no cita a una autoridad que nombre al responsable",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "La nota solo menciona la presencia de grupos armados en la zona, sin vincularlos al ataque.",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 4,
+   "h_nota": "Cuatro militares gravemente heridos.",
+   "danos": "No descritos.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-10",
+   "fuentes": [
+    "https://www.pares.com.co/caen-drones-en-cesar/"
+   ],
+   "id": "CO-2026-099"
   }
  ],
  "excluded": [
@@ -3701,6 +3807,13 @@
    "Vía Tierralta–Montería",
    "Disparos contra el vehículo blindado de protección en el que viajaba un periodista, sin heridos",
    "Sin atribución, móvil ni vínculo con una organización armada establecidos. Se revisará si las autoridades lo establecen."
+  ],
+  [
+   "2026-12-07",
+   "Risaralda",
+   "Belén de Umbría",
+   "Imputación a un presunto integrante del Clan del Golfo por un ataque armado contra un teniente de la Sijín",
+   "El hecho ocurrió el 20-ago-2025, fuera del periodo del observatorio."
   ]
  ],
  "context": [
