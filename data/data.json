@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3490,6 +3490,42 @@
     "https://www.pares.com.co/caen-drones-en-cesar/"
    ],
    "id": "CO-2026-099"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "Sin dato",
+   "depto": "Caquetá",
+   "mpio": "El Paujil",
+   "lat": 1.57,
+   "lon": -75.33,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Vía pública del casco urbano, cerca de la estación de Policía, la Alcaldía y el Concejo Municipal",
+   "tipo": "Explosión de una motocicleta con explosivos (motobomba) en el casco urbano; 14 heridos, dos de ellos graves, y daños en edificios públicos, viviendas, comercios y vehículos",
+   "mod": "Vehículo con explosivos",
+   "objetivo": "Fuerza Pública e infraestructura institucional",
+   "clase": "Presunto acto terrorista (clasificación analítica provisional)",
+   "autor": "Presuntas disidencias de las Farc (atribución preliminar de la Gobernación de Caquetá; sin confirmación oficial definitiva)",
+   "grupo": "Disidencias FARC",
+   "atrib": "D",
+   "evidencia": "La Gobernación de Caquetá atribuyó el hecho, al parecer, a integrantes de las disidencias de las Farc; las notas no reportan capturas y la investigación está en curso.",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 13,
+   "h_fp": 1,
+   "h_nota": "14 heridos según la Gobernación y la prensa (un reporte temprano daba 12); dos en estado grave, incluido un menor entre los estables; entre los heridos figura un patrullero.",
+   "danos": "Afectaciones en la estación de Policía, el Concejo Municipal, viviendas, locales comerciales y vehículos; magnitud no cuantificada.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-11",
+   "fuentes": [
+    "https://www.infobae.com/colombia/2026/12/11/unos-14-heridos-dejo-explosion-de-una-moto-bomba-cerca-a-la-estacion-de-policia-en-el-paujil-caqueta/",
+    "https://www.eltiempo.com/colombia/otras-ciudades/motobomba-en-caqueta-deja-varios-heridos-y-una-estacion-de-policia-afectada-esto-se-sabe-3608666",
+    "https://www.chicanoticias.com/2026/12/11/paujil-atentado-disidencias/"
+   ],
+   "id": "CO-2026-100"
   }
  ],
  "excluded": [
