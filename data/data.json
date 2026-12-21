@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "events": [
   {
    "id": "CO-2026-001",
@@ -3882,9 +3882,9 @@
   },
   {
    "prec_coord": "Municipal aproximada",
-   "grupo": "No determinado",
-   "atrib": "E",
-   "autor": "No atribuido: no se ha señalado oficialmente a ninguna estructura",
+   "grupo": "ELN",
+   "atrib": "D",
+   "autor": "ELN, frente urbano (hipótesis principal de la Gobernadora del Valle tras un consejo de seguridad; sin confirmación oficial)",
    "m_fp": 1,
    "h_fp": 3,
    "m_civ": 0,
@@ -3904,17 +3904,17 @@
    "mod": "Explosivo / IED",
    "objetivo": "Fuerza Pública",
    "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
-   "evidencia": "El Ejército señaló que las circunstancias son materia de investigación; las notas leídas no identifican responsables.",
+   "evidencia": "La Gobernadora del Valle señaló al frente urbano del ELN como presunto responsable por las características del ataque y su semejanza con hechos recientes en Cali; la investigación sigue abierta. No es un hecho judicialmente probado.",
    "h_nota": "Un soldado muerto y tres militares heridos, según el Ejército y la Secretaría de Salud.",
    "fuentes": [
     "https://diariodelnorte.net/nacion/atentado-con-explosivos-contra-patrulla-del-ejercito-deja-un-soldado-muerto-y-tres-heridos-en-yumbo-valle-del-cauca/",
     "https://diariodelnorte.net/nacion/ejercito-identifico-al-soldado-fallecido-en-atentado-con-explosivos-en-yumbo/",
-    "https://www.eldiario.com.co/noticias/colombia/atentado-contra-la-fuerza-publica-en-yumbo-deja-un-militar-muerto/"
+    "https://www.semana.com/nacion/cali/articulo/gobernadora-del-valle-atribuyo-al-eln-atentado-contra-patrulla-militar-en-yumbo-que-dejo-un-soldado-muerto/202608/"
    ],
    "id": "CO-2026-111",
    "discrepancia": "",
    "eco": "No cuantificado",
-   "actualizacion": "2026-12-20"
+   "actualizacion": "2026-12-21"
   },
   {
    "prec_coord": "Municipal aproximada",
@@ -4090,6 +4090,42 @@
    "discrepancia": "",
    "eco": "No cuantificado",
    "actualizacion": "2026-12-20"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "Madrugada",
+   "depto": "Arauca",
+   "mpio": "Vía Saravena–Arauca (municipio no precisado por las fuentes)",
+   "lat": 7.0,
+   "lon": -71.45,
+   "prec_coord": "Departamental aproximada",
+   "lugar": "Eje vial que comunica Saravena con Arauca; escolta motorizada del Grupo de Caballería Liviano N.º 7",
+   "tipo": "Activación de un área preparada con explosivos al paso de una escolta motorizada del Ejército; un soldado muerto y un militar herido",
+   "mod": "Explosivo / IED",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "autor": "No atribuido: el Ejército no relacionó el hecho con ningún grupo armado",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "La Décima Octava Brigada calificó el hecho como acción terrorista y anunció denuncias y operaciones para ubicar a los responsables, sin nombrar a ninguna estructura. No se infiere autoría por presencia territorial.",
+   "m_civ": 0,
+   "m_fp": 1,
+   "h_civ": 0,
+   "h_fp": 1,
+   "h_nota": "Un soldado profesional muerto y un militar herido atendido en Arauca, según el Ejército.",
+   "danos": "Vehículo militar afectado, sin descripción detallada.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "fuentes": [
+    "https://www.infobae.com/colombia/2026/12/21/un-soldado-muerto-y-otro-herido-dejo-ataque-con-explosivos-contra-patrulla-militar-en-arauca-esto-se-sabe/",
+    "https://www.elespectador.com/judicial/un-soldado-murio-y-dos-resultaron-heridos-en-atentado-con-explosivos-entre-saravena-y-arauca/",
+    "https://eldiario.com/2026/12/21/soldado-muerto-herido-ataque-explosivos-colombia/"
+   ],
+   "id": "CO-2026-117",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-21"
   }
  ],
  "excluded": [
@@ -4505,6 +4541,20 @@
    "Quinchía",
    "Masacre con armas de fuego en el corregimiento de Irra (8 muertos según Indepaz)",
    "Autoría y vínculo con una organización armada no establecidos por las autoridades en las fuentes leídas; se revisará si lo establecen."
+  ],
+  [
+   "2026-12-20",
+   "Huila",
+   "Gigante",
+   "Artefacto explosivo activado contra un local de apuestas en el barrio La Independencia; daños en la fachada, sin heridos",
+   "Ataque contra un establecimiento comercial sin vínculo con una organización armada establecido por las autoridades en las fuentes leídas (casos análogos de Hobo y Campoalegre)."
+  ],
+  [
+   "2026-12-20",
+   "Antioquia",
+   "Yarumal",
+   "Video de un motociclista que transporta un cilindro con siglas de las Farc",
+   "No constituye un hecho violento; sin corroboración oficial ni incautación."
   ]
  ],
  "context": [
