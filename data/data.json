@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "id": "CO-2026-001",
@@ -4027,7 +4027,7 @@
    "m_fp": 0,
    "h_fp": 0,
    "m_civ": 0,
-   "h_civ": 0,
+   "h_civ": 1,
    "desplaz": "No documentado",
    "servicios": "No documentado",
    "estado": "Preliminar",
@@ -4039,21 +4039,21 @@
    "lat": 8.5,
    "lon": -72.75,
    "lugar": "Corregimiento de Campo Dos, zona rural",
-   "tipo": "Catorce explosiones consecutivas de artefactos lanzados desde drones; según la prensa, dirigidas contra tropas que custodian la zona",
+   "tipo": "Catorce explosiones consecutivas de artefactos lanzados desde drones; según la prensa, dirigidas contra tropas que custodian la zona; un civil herido",
    "mod": "Dron con explosivos",
    "objetivo": "Fuerza Pública y población civil",
    "clase": "Incierto – autoría y finalidad no establecidas",
    "evidencia": "Las notas leídas coinciden en que no se conoce la autoría. El Presidente se refirió a enfrentamientos entre el ELN y el Frente 33 en Campo Dos, sin atribuir expresamente estas explosiones.",
-   "h_nota": "Sin víctimas confirmadas en el reporte preliminar de las autoridades.",
+   "h_nota": "Un civil herido por esquirlas, trasladado al Hospital Regional Norte de Tibú, según la prensa.",
    "fuentes": [
     "https://www.infobae.com/colombia/2026/12/20/reportan-14-explosiones-en-tibu-y-ataque-con-drones-deja-tres-heridos-en-el-tarra/",
     "https://www.eltiempo.com/colombia/otras-ciudades/alerta-maxima-en-tibu-el-tarra-y-santiago-tras-noche-de-terror-por-14-explosiones-con-drones-en-el-catatumbo-3610745",
-    "https://larazon.co/ataque-con-drones-en-campo-dos-tibu-reportan-14-explosivos-lanzados-durante-la-noche/"
+    "https://www.elheraldo.co/colombia/2026/12/20/un-civil-resulto-herido-en-medio-de-enfrentamientos-entre-el-eln-y-las-disidencias-en-tibu-norte-de-santander/"
    ],
    "id": "CO-2026-115",
    "discrepancia": "",
    "eco": "No cuantificado",
-   "actualizacion": "2026-12-20"
+   "actualizacion": "2026-12-23"
   },
   {
    "prec_coord": "Municipal aproximada",
@@ -4304,6 +4304,42 @@
    "discrepancia": "",
    "eco": "No cuantificado",
    "actualizacion": "2026-12-22"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "Noche",
+   "depto": "Bolívar",
+   "mpio": "Arenal",
+   "lat": 8.46,
+   "lon": -73.94,
+   "prec_coord": "Municipal aproximada",
+   "lugar": "Estación de Policía de Arenal del Sur",
+   "tipo": "Ataque con explosivos lanzados desde drones contra la estación de Policía; sexto contra esa sede, según el Alcalde",
+   "mod": "Dron con explosivos",
+   "objetivo": "Fuerza Pública",
+   "clase": "Ataque armado contra Fuerza Pública (clasificación analítica provisional)",
+   "autor": "No atribuido: no se ha señalado oficialmente a ninguna estructura",
+   "grupo": "No determinado",
+   "atrib": "E",
+   "evidencia": "El Gobernador de Bolívar y el Alcalde de Arenal confirmaron el ataque, sin señalar responsables.",
+   "m_civ": 0,
+   "m_fp": 0,
+   "h_civ": 0,
+   "h_fp": 0,
+   "h_nota": "Sin víctimas confirmadas; al cierre no había balance oficial de heridos.",
+   "danos": "No informados.",
+   "desplaz": "No documentado",
+   "servicios": "No documentado",
+   "estado": "Preliminar",
+   "fuentes": [
+    "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-con-drones-cargados-de-explosivos-golpeo-la-estacion-de-policia-de-arenal-en-el-sur-de-bolivar-la-noche-del-martes-22-de-diciembre-3611390",
+    "https://www.vanguardia.com/colombia/2026/12/22/a-esta-hora-reportan-nuevo-ataque-con-drones-bomba-en-el-sur-de-bolivar/",
+    "https://www.infobae.com/colombia/2026/12/23/arenal-bolivar-sufrio-nuevo-ataque-con-drones-bomba-contra-estacion-de-policia-ya-van-varios-atentados/"
+   ],
+   "id": "CO-2026-123",
+   "discrepancia": "",
+   "eco": "No cuantificado",
+   "actualizacion": "2026-12-23"
   }
  ],
  "excluded": [
@@ -4740,6 +4776,62 @@
    "Pitalito",
    "Mujer herida con arma de fuego entre los barrios Primero de Mayo y El Porvenir",
    "Móvil y responsables en investigación; sin vínculo con una organización armada establecido por las autoridades."
+  ],
+  [
+   "2026-12-08",
+   "Putumayo",
+   "Puerto Leguízamo",
+   "Cinco explosiones de artefactos lanzados desde drones dentro de un resguardo indígena en el Mecaya, denunciadas por la Opiac",
+   "Reportadas en el marco de enfrentamientos entre grupos armados; objetivo y responsables no precisados, sin víctimas informadas."
+  ],
+  [
+   "2026-12-12",
+   "Arauca",
+   "Fortul y Arauquita",
+   "Atentados contra los oleoductos Bicentenario (vereda Palo de Agua) y Caño Limón-Coveñas (vereda La Brasilia)",
+   "Pendiente: las fuentes dan la fecha de detección (12-dic) o un rango (10 al 12-dic), no la de ocurrencia; sin atribución. Se registrará si se precisa."
+  ],
+  [
+   "2026-12-12",
+   "Cauca y Nariño",
+   "El Tambo y vía a Los Andes Sotomayor",
+   "Explosivo contra una tanqueta de la Policía (1 herido) y artefacto contra militares (5 heridos), mencionados en balances de prensa",
+   "Fecha de cada hecho no precisada; no se halló una nota propia de diciembre y ambos coinciden con hechos de abril de 2025."
+  ],
+  [
+   "2026-12-20",
+   "Cauca",
+   "Cajibío",
+   "Homicidio de un suboficial del Ejército que estaba de permiso, frente a su vivienda",
+   "Móvil y responsables en investigación; el Ejército no lo ha atribuido a ninguna estructura armada. Se revisará."
+  ],
+  [
+   "2026-12-21",
+   "Cauca",
+   "Silvia",
+   "Combates entre el Ejército y las disidencias en zona rural; un bus quedó en medio del cruce de disparos",
+   "Combate entre Fuerza Pública y grupo armado; no es un ataque."
+  ],
+  [
+   "2026-12-22",
+   "Valle del Cauca",
+   "Pradera",
+   "Operación del Ejército contra el frente 57 de las disidencias, con combates",
+   "Operación de la Fuerza Pública (combate); no es un ataque."
+  ],
+  [
+   "2026-12-22",
+   "Tolima",
+   "Ataco",
+   "Explosión durante una visita de la Gobernadora",
+   "Detonación controlada de un artefacto hallado por la Fuerza Pública; las autoridades descartaron un atentado."
+  ],
+  [
+   "2026-12-23",
+   "Huila",
+   "Campoalegre",
+   "Artefacto explosivo contra un local de insumos agrícolas, con daños en la fachada y sin lesionados reportados",
+   "Ataque contra un establecimiento comercial sin vínculo con una organización armada establecido por las autoridades (mismo criterio que los hechos del 12 y el 19-dic)."
   ]
  ],
  "context": [
